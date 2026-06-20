@@ -34599,5 +34599,12 @@
     "author": "Thive-N",
     "description": "A lightweight vault manager - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thive-n/Orion"
+  },
+  {
+    "id": "bases-collapsing-group-table",
+    "name": "Collapsing Group Table",
+    "author": "Gilbert Hyatt",
+    "description": "A Bases table view whose groups collapse like a tree, with nested groups, inline editing, and tag/link autocomplete.",
+    "repo": "ghyatt/bases-collapsing-group-table"
   }
 ]
