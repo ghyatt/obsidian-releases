@@ -34765,7 +34765,7 @@
     "id": "bases-collapsing-group-table",
     "name": "Collapsing Group Table",
     "author": "Gilbert Hyatt",
-    "description": "A Bases table view whose groups collapse like a tree, with nested groups, inline editing, and tag/link autocomplete. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Bases table and card views whose groups collapse like a tree — nested groups, inline editing, card badges, and a built-in image viewer.",
     "repo": "ghyatt/bases-collapsing-group-table"
   },
   {
